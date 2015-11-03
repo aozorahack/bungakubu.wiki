@@ -7,4 +7,8 @@ https://github.com/nanbuwks/bungakubu/tree/update
 
 ## 旧字体を集めよう！
 
-test
+実 / 實
+辞 / 辭
+帰 / 歸
+聴 / 聽
+検 / 檢
