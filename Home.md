@@ -19,4 +19,7 @@ https://github.com/nanbuwks/bungakubu/tree/update
 帰 / 歸
 聴 / 聽
 検 / 檢
+発 / 發
+来 / 來
+気 / 氣
 ```
