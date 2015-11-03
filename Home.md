@@ -10,6 +10,11 @@ https://atnd.org/events/71661
 巌谷チーム作業ブランチ
 https://github.com/nanbuwks/bungakubu/tree/update
 
+### 備考
+
+p15
+- 「朝」: どの旧字に該当するか不明: つくり「月」の中の線が点
+- 「満」: どの旧字に該当するか不明: つくり
 
 ## 旧字体を集めよう！
 
