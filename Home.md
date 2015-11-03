@@ -22,4 +22,13 @@ https://github.com/nanbuwks/bungakubu/tree/update
 発 / 發
 来 / 來
 気 / 氣
+関 / 關
+図 / 圖
+当 / 當
+増 / 增
+体 / 體
+与 / 與
+担 / 擔
+数 / 數
+冊 / 册
 ```
