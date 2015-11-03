@@ -31,4 +31,13 @@ https://github.com/nanbuwks/bungakubu/tree/update
 担 / 擔
 数 / 數
 冊 / 册
+将 / 將
+圧 / 壓
+焼 / 燒
+台 / 臺
+庁 / 廳
+広 / 廣
+乗 / 乘
+滞 / 滯
+対 / 對
 ```
