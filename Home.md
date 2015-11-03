@@ -6,3 +6,5 @@ https://github.com/nanbuwks/bungakubu/tree/update
 
 
 ## 旧字体を集めよう！
+
+test
